@@ -1,0 +1,9 @@
+h1{
+    color:blue;
+    background-color: aqua;
+    border-radius:100%;
+    text-align: center;
+}
+body{
+    padding: 20%;
+}
